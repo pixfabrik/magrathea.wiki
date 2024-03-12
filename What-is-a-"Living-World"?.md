@@ -14,7 +14,13 @@ Since the pixels are just indexes into color palette entries, they don't really 
 
 This is what gives the scene its colors. It's also where the color cycling information comes from. You can have as many palettes as you want.
 
-The palettes form a sequence throughout the entire day, from midnight to noon and on to midnight. Each palette has a starting and ending time. During the gap between one palette's and time and the next palette's start time, the colors fade between them.
+Palettes are applied using modes.
+
+## Modes
+
+A mode defines a sequence of palettes for an entire day under a particular weather condition. For instance, you might have one mode for a clear day, and another mode for a cloudy day.
+
+The mode lists what palettes to show with starting an ending times for each. During the gap between one palette's and time and the next palette's start time, the colors fade between them.
 
 ## Overlays
 
