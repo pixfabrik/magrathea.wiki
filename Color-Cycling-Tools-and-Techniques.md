@@ -8,3 +8,5 @@ These paint apps support color cycling techniques:
 * PyDPainter - https://github.com/mriale/PyDPainter.
 
 If you're not already using one of them, DPaint.js might be a good starting point, since it runs directly in the browser, so it's easy to get set up.
+
+For technique, watch Mark Ferrari's talk on the subject: https://www.youtube.com/watch?v=aMcJ1Jvtef0 The color cycling section starts around 50 minutes in.
