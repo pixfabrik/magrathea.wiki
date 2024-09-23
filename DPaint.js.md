@@ -1,3 +1,5 @@
+[DPaint.js](https://www.stef.be/dpaint/) - (Free, Web)
+
 ## How to color cycle with DPaint.js
 
 1) Make a design with multiple colors. Make sure each of these colors have their own palette index- and that these indexes are only used in areas you want to cycle (the program is fine having two indexes that have the exact same color). If you haven't set up a palette yet, you can go Palette > From Image, though be aware that if you've got any multiply layers or partial transparencies going on, it'll add the resultant color, so you might end up with stuff you haven't explicitly put in your image.
