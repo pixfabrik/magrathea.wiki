@@ -15,6 +15,7 @@ Ian Gillman's [Living Worlds for iOS / Android](https://iangilman.medium.com/liv
 * [Pixel Over](https://pixelover.io/) - (Paid; Windows, Mac, Linux) - [Color cycling announcement](https://deakcor.itch.io/pixelover/devlog/317241/pixelover-08-static-3d).
 * [GrafX2](http://grafx2.chez.com/) - (Free; Windows, Mac, Linux).
 * [PyDPainter](https://github.com/mriale/PyDPainter) - (Free; Windows).
+* [Aseprite](https://www.aseprite.org/) - [Color cycling instructions](https://community.aseprite.org/t/color-cycling-palette-shifting-v0-05-update-29-12-2020/7604)
 
 If you're not already using one of them, DPaint.js might be a good starting point, since it runs directly in the browser, so it's easy to get set up.
 
