@@ -16,7 +16,7 @@ You could you could probably use https://neocities.org/.
 
 https://app.netlify.com/drop looks like another option.
 
-## video
+## Video
 
 If you convert it to a video (either within your creation tool or by screen recording), you can upload it to YouTube or social media. It's not the full experience, but it can reach an audience that might not otherwise see it.
 
